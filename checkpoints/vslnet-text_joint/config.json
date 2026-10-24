@@ -1,0 +1,95 @@
+{
+  "datasets": {
+    "euronews": {
+      "base_dir": "...",
+      "asr_dir": "...",
+      "layout": "euronews",
+      "languages": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "pt",
+        "it"
+      ]
+    },
+    "ytseg": {
+      "base_dir": "...",
+      "asr_dir": "...",
+      "layout": "flat"
+    }
+  },
+  "splits": {
+    "train": [
+      "euronews:en",
+      "euronews:de",
+      "euronews:es",
+      "euronews:fr",
+      "euronews:pt",
+      "euronews:it",
+      "ytseg"
+    ],
+    "dev": [
+      "euronews:en",
+      "euronews:de",
+      "euronews:es",
+      "euronews:fr",
+      "euronews:pt",
+      "euronews:it",
+      "ytseg"
+    ],
+    "test": [
+      "euronews:en",
+      "euronews:de",
+      "euronews:es",
+      "euronews:fr",
+      "euronews:pt",
+      "euronews:it",
+      "ytseg"
+    ]
+  },
+  "embed_model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "title_token_embeddings": true,
+  "enc_layer_id": 32,
+  "enc_variant": "sent_ext_mean",
+  "num_train_recordings": null,
+  "num_dev_recordings": null,
+  "num_test_recordings": null,
+  "load_encoder_states": false,
+  "output_dir": "train_output",
+  "overwrite_output_dir": true,
+  "sent_emb_cache": null,
+  "num_train_epochs": 20.0,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "batch_size": 8,
+  "gradient_accumulation_steps": 4,
+  "warmup_ratio": 0.05,
+  "lr_scheduler_type": "cosine",
+  "fp16": false,
+  "bf16": true,
+  "dataloader_num_workers": 0,
+  "logging_steps": 50,
+  "eval_strategy": "epoch",
+  "eval_steps": 500,
+  "save_strategy": "epoch",
+  "save_steps": 500,
+  "save_total_limit": 2,
+  "early_stopping_patience": 2,
+  "early_stopping_threshold": 0.0,
+  "load_best_model_at_end": true,
+  "metric_for_best_model": "eval_r1_iou_0_5",
+  "greater_is_better": true,
+  "report_to": [],
+  "seed": 0,
+  "label_names": [
+    "start_position",
+    "end_position"
+  ],
+  "iou_thresholds": [
+    0.3,
+    0.5,
+    0.7
+  ],
+  "max_span": null
+}

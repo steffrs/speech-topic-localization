@@ -1,0 +1,9 @@
+{
+  "model_id": "qmsum-pointer-text",
+  "model_kwargs": {
+    "input_dim": 384,
+    "query_dim": 384,
+    "d_model": 128
+  },
+  "load_audio_encodings": false
+}

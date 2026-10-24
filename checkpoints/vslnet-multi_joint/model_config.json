@@ -1,0 +1,12 @@
+{
+  "model_id": "vslnet-multi",
+  "model_kwargs": {
+    "input_dim": 384,
+    "query_dim": 384,
+    "d_model": 128,
+    "use_qgh": true,
+    "fusion_mode": "gated",
+    "acoustic_in_dim": 1280
+  },
+  "load_audio_encodings": true
+}

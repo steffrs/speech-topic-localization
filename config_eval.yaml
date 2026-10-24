@@ -1,0 +1,9 @@
+trainer:
+  datasets:
+    euronews:
+      base_dir: "/path/to/SpeechTopSeg/additional_experiments/data"
+      asr_dir: "/path/to/preprocessed/euronews_en"
+      layout: "euronews"
+      languages: ["en"]
+  splits:
+    test: ["euronews:en"]

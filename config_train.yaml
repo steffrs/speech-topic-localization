@@ -1,0 +1,29 @@
+trainer:
+  datasets:
+    euronews:
+      base_dir: "/path/to/SpeechTopSeg/additional_experiments/data"
+      asr_dir: "/path/to/preprocessed/euronews"
+      layout: "euronews"
+      languages: ["en", "fr"]
+  splits:
+    train: ["euronews:en", "euronews:fr"]
+    dev: ["euronews:en", "euronews:fr"]
+    test: ["euronews:en", "euronews:fr"]
+  embed_model_id: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  enc_layer_id: 32
+  enc_variant: "sent_ext_mean"
+  title_token_embeddings: true
+  sent_emb_cache: "./.emb_cache_euronews_bfloat16"
+  batch_size: 32
+  gradient_accumulation_steps: 1
+  dataloader_num_workers: 0
+  bf16: true
+  early_stopping_patience: 2
+  report_to: []
+  output_dir: "train_output"
+model:
+  id: "vslnet-multi"
+  d_model: 128
+  use_qgh: true
+  fusion_mode: "gated"
+  acoustic_in_dim: 1280
