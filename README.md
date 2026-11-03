@@ -1,5 +1,7 @@
 # speech-topic-localization
-Code repository for the EMNLP 2026 paper "Reusing Latent Speech Representations for Query-Conditioned Topic Localization in Transcripts"
+Code repository for the paper 
+[Reusing Latent Speech Representations for Query-Conditioned Topic Localization in Transcripts](https://aclanthology.org/2026.emnlp-main.2701/)
+(EMNLP 2026 Main Conference).
 
 ## Setup
 
@@ -108,3 +110,32 @@ The script prints JSON with the topic, zero-based inclusive sentence indices,
 timestamps in seconds, and selected text. Add `--output prediction.json` to save
 the result. QMSum uses predicted start context during inference, so its predictions
 can differ from its gold-conditioned evaluation behavior.
+
+
+## Citation
+
+If you find this work useful, please cite our paper:
+
+```bibtex
+@inproceedings{freisinger-etal-2026-reusing,
+    title = "Reusing Latent Speech Representations for Query-Conditioned Topic Localization in Transcripts",
+    author = "Freisinger, Steffen  and
+      Seeberger, Philipp  and
+      Ranzenberger, Thomas  and
+      Bocklet, Tobias  and
+      Riedhammer, Korbinian",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.2701/",
+    doi = "10.18653/2026.emnlp-main.2701",
+    pages = "61445--61458",
+    ISBN = "979-8-89176-459-0"
+}
+```
